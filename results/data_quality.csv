@@ -1,0 +1,22 @@
+check,severity,description,failures
+row_count_orders,error,fact_orders rows != raw orders rows,0
+pk_fact_orders,error,duplicate order_id,0
+pk_fact_order_items,error,"duplicate (order_id, order_item_id)",0
+pk_dim_customer,error,duplicate customer_unique_id,0
+pk_dim_product,error,duplicate product_id,0
+fk_orders_customer,error,orders whose customer is not in dim_customer,0
+fk_items_order,error,items whose order is not in fact_orders,0
+fk_items_product,error,items whose product is not in dim_product,0
+fk_items_seller,error,items whose seller is not in dim_seller,0
+fk_orders_date,error,order dates missing from dim_date,0
+negative_money,error,negative price / freight / payment,0
+review_out_of_range,error,review score outside 1-5,0
+delivery_metrics_on_undelivered,error,delivery days set on an undelivered order,0
+delivered_without_date,warn,status 'delivered' but no delivery date (excluded from delivery KPIs),8
+delivered_before_purchase,warn,delivery timestamp earlier than purchase,0
+orders_without_items,warn,orders with no items (mostly unavailable / canceled),775
+orders_without_payment,warn,orders with no payment record,1
+payment_mismatch,warn,"payment differs from items + freight by > R$1 (vouchers, interest on instalments)",1022
+delivered_without_review,warn,delivered orders with no review,646
+unknown_category,warn,products with no category,610
+multi_seller_orders,warn,orders fulfilled by more than one seller,1278

@@ -1,0 +1,87 @@
+table fact_order_items
+	lineageTag: 5b463570-4c88-509e-b42f-91ad071a2621
+
+	measure 'Revenue' = CALCULATE ( SUM ( fact_order_items[price] ), fact_orders[is_delivered] = 1 )
+		formatString: R$ #,0
+		displayFolder: Sales
+		lineageTag: 676f4bb0-7796-51a4-ae1b-4bc85975bfeb
+
+	measure 'Items Sold' = CALCULATE ( COUNTROWS ( fact_order_items ), fact_orders[is_delivered] = 1 )
+		formatString: #,0
+		displayFolder: Sales
+		lineageTag: 686aabab-f148-5ec3-a1bf-fd988f2f6f55
+
+	measure 'Avg Review (product view)' =
+			-- reviews live on orders; let product / seller / category filters reach them
+			CALCULATE (
+			    AVERAGE ( fact_orders[review_score] ),
+			    CROSSFILTER ( fact_order_items[order_id], fact_orders[order_id], BOTH )
+			)
+		formatString: 0.00
+		displayFolder: Reviews
+		lineageTag: 02bc81a9-60a0-5711-8eeb-ebc207910b9e
+
+	column order_id
+		dataType: string
+		isHidden
+		lineageTag: 25bdbd9b-0eb5-5f75-a33a-262df948d08d
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_item_id
+		dataType: int64
+		isHidden
+		lineageTag: 21f1088c-ed45-578c-b505-8008489aacf7
+		summarizeBy: none
+		sourceColumn: order_item_id
+
+	column product_id
+		dataType: string
+		isHidden
+		lineageTag: 2350c3fe-ad3d-5dda-bfb8-94764c85478f
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column seller_id
+		dataType: string
+		isHidden
+		lineageTag: 6fed45d1-59ed-527e-8dab-ef92032d2632
+		summarizeBy: none
+		sourceColumn: seller_id
+
+	column purchase_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: df51bfd2-cfe6-523f-841b-a50067d5582c
+		summarizeBy: none
+		sourceColumn: purchase_date
+
+	column order_status
+		dataType: string
+		lineageTag: e4bde1ee-77e5-5dff-88d8-3a229ebb6ab0
+		summarizeBy: none
+		sourceColumn: order_status
+
+	column price
+		dataType: double
+		lineageTag: 0c11aad7-9b46-514c-879d-1e5f466cbe64
+		summarizeBy: none
+		sourceColumn: price
+
+	column freight_value
+		dataType: double
+		lineageTag: 3da99a7b-0a71-59ae-b4a8-ed8007396f30
+		summarizeBy: none
+		sourceColumn: freight_value
+
+	partition fact_order_items = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_order_items.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"order_id", type text}, {"order_item_id", Int64.Type}, {"product_id", type text}, {"seller_id", type text}, {"purchase_date", type date}, {"order_status", type text}, {"price", type number}, {"freight_value", type number}}, "en-US")
+				in
+				    Typed
+

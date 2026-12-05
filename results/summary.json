@@ -1,0 +1,20 @@
+{
+  "orders_all_statuses": 99441,
+  "delivered_orders": 96470,
+  "revenue_brl": 13220248.93,
+  "avg_order_value_brl": 137.04,
+  "customers": 93350,
+  "repeat_customer_share": 0.03,
+  "repeat_customer_revenue_share": 0.0551,
+  "on_time_rate": 0.9323,
+  "median_delivery_days": 10.2,
+  "avg_review_on_time": 4.29,
+  "avg_review_late": 2.27,
+  "negative_review_share_on_time": 0.093,
+  "negative_review_share_late": 0.624,
+  "worst_month_late_rate": {
+    "month": "2018-03",
+    "late_rate": 0.19
+  },
+  "cancellation_rate": 0.0063
+}

@@ -1,0 +1,38 @@
+table dim_product
+	lineageTag: 07d08a47-3023-5361-94a6-65987877d28c
+
+	column product_id
+		dataType: string
+		isHidden
+		lineageTag: bbf50e6b-1c63-54b3-98bc-8532f6c9e3f2
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column category
+		dataType: string
+		lineageTag: a6f70754-fcf5-5ca7-8f82-16d07db76257
+		summarizeBy: none
+		sourceColumn: category
+
+	column weight_g
+		dataType: int64
+		lineageTag: c12050f0-f300-5a3b-8c4d-00e570bb4fc6
+		summarizeBy: none
+		sourceColumn: weight_g
+
+	column photos
+		dataType: int64
+		lineageTag: ffc21289-9426-5ed4-b653-6ab8c3802cba
+		summarizeBy: none
+		sourceColumn: photos
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"product_id", type text}, {"category", type text}, {"weight_g", Int64.Type}, {"photos", Int64.Type}}, "en-US")
+				in
+				    Typed
+

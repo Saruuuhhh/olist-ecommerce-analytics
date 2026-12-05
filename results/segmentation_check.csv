@@ -1,0 +1,7 @@
+,original prep,rebuilt model
+customer key used,customer_id (one per order),customer_unique_id (one per person)
+customers,"96,478","93,350"
+customers with 1 order,"96,478 (100%)","90,549 (97.0%)"
+customers with 2+ orders,0,"2,801 (3.0%)"
+max orders by one customer,1,15
+'Champions' + 'Loyal' labels,"66,162 (69%)",not meaningful: frequency is 1 for 97% of people

@@ -1,0 +1,90 @@
+table dim_customer
+	lineageTag: 54eebeee-752d-501a-a2d8-811af45fe1d3
+
+	column customer_unique_id
+		dataType: string
+		isHidden
+		lineageTag: 627c3e34-f663-5de1-9faa-cb8e89ae367e
+		summarizeBy: none
+		sourceColumn: customer_unique_id
+
+	column customer_city
+		dataType: string
+		lineageTag: 6cd56b73-1e10-5f58-a2ae-3c6c074516cf
+		summarizeBy: none
+		sourceColumn: customer_city
+
+	column customer_state
+		dataType: string
+		lineageTag: 7b67ac39-3fda-5123-84e1-4e9e5babfac9
+		summarizeBy: none
+		sourceColumn: customer_state
+
+	column first_order
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 07e4c1be-e340-5bb0-b219-9c4ce80a0234
+		summarizeBy: none
+		sourceColumn: first_order
+
+	column last_order
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 9a844711-56b8-5de5-a7e2-3a2a789523ac
+		summarizeBy: none
+		sourceColumn: last_order
+
+	column delivered_orders
+		dataType: int64
+		lineageTag: c24f6d0b-3c59-564d-a8c5-096eb7b7d098
+		summarizeBy: none
+		sourceColumn: delivered_orders
+
+	column spend
+		dataType: double
+		lineageTag: 34b8b0b6-95d8-58d4-a2db-65941bdc0ef1
+		summarizeBy: none
+		sourceColumn: spend
+
+	column recency_days
+		dataType: int64
+		lineageTag: fdfa6694-9212-5986-9dfd-3a94eec33945
+		summarizeBy: none
+		sourceColumn: recency_days
+
+	column customer_type
+		dataType: string
+		lineageTag: 3accb4b9-c760-56e6-a287-20c7a4b7bbfb
+		summarizeBy: none
+		sourceColumn: customer_type
+
+	column recency_band
+		dataType: string
+		lineageTag: a2e773ef-f57d-5c47-a83f-d7f445541f72
+		summarizeBy: none
+		sourceColumn: recency_band
+		sortByColumn: recency_band_order
+
+	column recency_band_order
+		dataType: int64
+		isHidden
+		lineageTag: 5325c5b8-1270-5fa3-83f8-3fe7915af0a1
+		summarizeBy: none
+		sourceColumn: recency_band_order
+
+	column spend_band
+		dataType: string
+		lineageTag: 23de5385-5814-5f12-8861-3ee42011f0ce
+		summarizeBy: none
+		sourceColumn: spend_band
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_customer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"customer_unique_id", type text}, {"customer_city", type text}, {"customer_state", type text}, {"first_order", type date}, {"last_order", type date}, {"delivered_orders", Int64.Type}, {"spend", type number}, {"recency_days", Int64.Type}, {"customer_type", type text}, {"recency_band", type text}, {"recency_band_order", Int64.Type}, {"spend_band", type text}}, "en-US")
+				in
+				    Typed
+

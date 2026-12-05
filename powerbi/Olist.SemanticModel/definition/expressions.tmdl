@@ -1,0 +1,4 @@
+/// Folder holding the star-schema CSVs written by src/build_model.py (keep the trailing backslash)
+expression DataFolder = "E:\portfolio\olist-ecommerce-analytics\data\model\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: c3c95621-cd92-5aee-be35-df26adf15b79
+

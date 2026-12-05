@@ -1,0 +1,373 @@
+{
+  "config": "{\"version\": \"5.73\", \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true, \"useEnhancedTooltips\": true}, \"themeCollection\": {\"baseTheme\": {\"name\": \"CY26SU05\", \"type\": 2, \"version\": {\"visual\": \"2.9.0\", \"report\": \"3.3.0\", \"page\": \"2.3.1\"}}}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "f3724977b4cd58229",
+      "displayName": "Sales overview",
+      "ordinal": 0,
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 10,
+          "z": 0,
+          "width": 780,
+          "height": 70,
+          "config": "{\"name\": \"c3b7b6befd695ae89\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 780, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Olist marketplace: sales overview\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\"}}]}, {\"textRuns\": [{\"value\": \"Delivered orders, Sep 2016 - Aug 2018 \\u00b7 revenue = item prices in BRL, excl. freight\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#605E5C\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 820,
+          "y": 20,
+          "z": 1,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"b4795500515b532b8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 820, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.year\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_date\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_date\"}}, \"Property\": \"year\"}, \"Name\": \"dim_date.year\", \"NativeReferenceName\": \"year\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Year'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 970,
+          "y": 20,
+          "z": 2,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"efbaf46df63e5c488\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 970, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customer.customer_state\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_state\"}, \"Name\": \"dim_customer.customer_state\", \"NativeReferenceName\": \"customer_state\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customer state'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1120,
+          "y": 20,
+          "z": 3,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"482eb06a62b856bb9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1120, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_product.category\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_product\", \"Entity\": \"dim_product\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_product\"}}, \"Property\": \"category\"}, \"Name\": \"dim_product.category\", \"NativeReferenceName\": \"category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 95,
+          "z": 4,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"f52573be0dd15b2eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_order_items.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_order_items\", \"Entity\": \"fact_order_items\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}, \"Name\": \"fact_order_items.Revenue\", \"NativeReferenceName\": \"Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 227,
+          "y": 95,
+          "z": 5,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"4d764493cdbd5306a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 227, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Delivered Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Delivered Orders\"}, \"Name\": \"fact_orders.Delivered Orders\", \"NativeReferenceName\": \"Delivered Orders\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Delivered Orders'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 95,
+          "z": 6,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"e7818eec16f254459\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Avg Order Value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Order Value\"}, \"Name\": \"fact_orders.Avg Order Value\", \"NativeReferenceName\": \"Avg Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Order Value'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 641,
+          "y": 95,
+          "z": 7,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"34c0a26108f95dfea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 641, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Customers\"}, \"Name\": \"fact_orders.Customers\", \"NativeReferenceName\": \"Customers\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 848,
+          "y": 95,
+          "z": 8,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"5f0f10e8684d512eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 848, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.On-Time Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"On-Time Rate\"}, \"Name\": \"fact_orders.On-Time Rate\", \"NativeReferenceName\": \"On-Time Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-Time Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1055,
+          "y": 95,
+          "z": 9,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"c7c3ba7b4519536db\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1055, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Avg Review\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Review\"}, \"Name\": \"fact_orders.Avg Review\", \"NativeReferenceName\": \"Avg Review\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Review'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 205,
+          "z": 10,
+          "width": 760,
+          "height": 500,
+          "config": "{\"name\": \"226f5e2211555c14a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 205, \"z\": 0, \"width\": 760, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.year_month\"}], \"Y\": [{\"queryRef\": \"fact_order_items.Revenue\"}], \"Y2\": [{\"queryRef\": \"fact_orders.Late Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_date\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"fact_order_items\", \"Entity\": \"fact_order_items\", \"Type\": 0}, {\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_date\"}}, \"Property\": \"year_month\"}, \"Name\": \"dim_date.year_month\", \"NativeReferenceName\": \"year_month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}, \"Name\": \"fact_order_items.Revenue\", \"NativeReferenceName\": \"Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Late Rate\"}, \"Name\": \"fact_orders.Late Rate\", \"NativeReferenceName\": \"Late Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_date\"}}, \"Property\": \"year_month\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly revenue and share of orders delivered late (2017-2018)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"9d0a959f6ddb5196a\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_date\"}}, \"Property\": \"year\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"year\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"2017L\"}}], [{\"Literal\": {\"Value\": \"2018L\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 795,
+          "y": 205,
+          "z": 11,
+          "width": 465,
+          "height": 500,
+          "config": "{\"name\": \"0b33a5f309955adeb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 795, \"y\": 205, \"z\": 0, \"width\": 465, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_product.category\"}], \"Y\": [{\"queryRef\": \"fact_order_items.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_product\", \"Entity\": \"dim_product\", \"Type\": 0}, {\"Name\": \"fact_order_items\", \"Entity\": \"fact_order_items\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_product\"}}, \"Property\": \"category\"}, \"Name\": \"dim_product.category\", \"NativeReferenceName\": \"category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}, \"Name\": \"fact_order_items.Revenue\", \"NativeReferenceName\": \"Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by category'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "0a5424a5a22f5996a",
+      "displayName": "Delivery & reviews",
+      "ordinal": 1,
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 10,
+          "z": 0,
+          "width": 780,
+          "height": 70,
+          "config": "{\"name\": \"cf995083df6150ca8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 780, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Delivery promise vs reviews\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\"}}]}, {\"textRuns\": [{\"value\": \"Late = delivered on a later day than the date promised at checkout\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#605E5C\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 820,
+          "y": 20,
+          "z": 1,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"b4795500515b532b8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 820, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.year\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_date\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_date\"}}, \"Property\": \"year\"}, \"Name\": \"dim_date.year\", \"NativeReferenceName\": \"year\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Year'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 970,
+          "y": 20,
+          "z": 2,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"efbaf46df63e5c488\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 970, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customer.customer_state\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_state\"}, \"Name\": \"dim_customer.customer_state\", \"NativeReferenceName\": \"customer_state\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customer state'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1120,
+          "y": 20,
+          "z": 3,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"482eb06a62b856bb9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1120, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_product.category\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_product\", \"Entity\": \"dim_product\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_product\"}}, \"Property\": \"category\"}, \"Name\": \"dim_product.category\", \"NativeReferenceName\": \"category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 95,
+          "z": 4,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"f52573be0dd15b2eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Late Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Late Rate\"}, \"Name\": \"fact_orders.Late Rate\", \"NativeReferenceName\": \"Late Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Late Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 227,
+          "y": 95,
+          "z": 5,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"4d764493cdbd5306a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 227, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Avg Delivery Days\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Delivery Days\"}, \"Name\": \"fact_orders.Avg Delivery Days\", \"NativeReferenceName\": \"Avg Delivery Days\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Delivery Days'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 95,
+          "z": 6,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"e7818eec16f254459\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Avg Review\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Review\"}, \"Name\": \"fact_orders.Avg Review\", \"NativeReferenceName\": \"Avg Review\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Review'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 641,
+          "y": 95,
+          "z": 7,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"34c0a26108f95dfea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 641, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Negative Review %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Negative Review %\"}, \"Name\": \"fact_orders.Negative Review %\", \"NativeReferenceName\": \"Negative Review %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Negative Review %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 848,
+          "y": 95,
+          "z": 8,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"5f0f10e8684d512eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 848, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Late Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Late Orders\"}, \"Name\": \"fact_orders.Late Orders\", \"NativeReferenceName\": \"Late Orders\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Late Orders'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1055,
+          "y": 95,
+          "z": 9,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"c7c3ba7b4519536db\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1055, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Cancellation Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Cancellation Rate\"}, \"Name\": \"fact_orders.Cancellation Rate\", \"NativeReferenceName\": \"Cancellation Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cancellation Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 205,
+          "z": 10,
+          "width": 620,
+          "height": 500,
+          "config": "{\"name\": \"f241a31dbfde547c8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 205, \"z\": 0, \"width\": 620, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_orders.delay_band\"}], \"Y\": [{\"queryRef\": \"fact_orders.Negative Review %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"delay_band\"}, \"Name\": \"fact_orders.delay_band\", \"NativeReferenceName\": \"delay_band\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Negative Review %\"}, \"Name\": \"fact_orders.Negative Review %\", \"NativeReferenceName\": \"Negative Review %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"delay_band\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Share of 1-2 star reviews by delivery vs promised date'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 655,
+          "y": 205,
+          "z": 11,
+          "width": 605,
+          "height": 500,
+          "config": "{\"name\": \"98888b62a6555e288\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 655, \"y\": 205, \"z\": 0, \"width\": 605, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customer.customer_state\"}, {\"queryRef\": \"fact_orders.Delivered Orders\"}, {\"queryRef\": \"fact_orders.Avg Delivery Days\"}, {\"queryRef\": \"fact_orders.Late Rate\"}, {\"queryRef\": \"fact_orders.Avg Review\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}, {\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_state\"}, \"Name\": \"dim_customer.customer_state\", \"NativeReferenceName\": \"customer_state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Delivered Orders\"}, \"Name\": \"fact_orders.Delivered Orders\", \"NativeReferenceName\": \"Delivered Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Delivery Days\"}, \"Name\": \"fact_orders.Avg Delivery Days\", \"NativeReferenceName\": \"Avg Delivery Days\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Late Rate\"}, \"Name\": \"fact_orders.Late Rate\", \"NativeReferenceName\": \"Late Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Review\"}, \"Name\": \"fact_orders.Avg Review\", \"NativeReferenceName\": \"Avg Review\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Delivered Orders\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'By customer state'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "0d413c4b01f35e34b",
+      "displayName": "Customers",
+      "ordinal": 2,
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "filters": "[]",
+      "config": "{}",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 10,
+          "z": 0,
+          "width": 780,
+          "height": 70,
+          "config": "{\"name\": \"2b012136c377550b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 780, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Customers: who comes back?\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\"}}]}, {\"textRuns\": [{\"value\": \"A customer is a person (customer_unique_id); Olist issues a new customer_id for every order\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#605E5C\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 820,
+          "y": 20,
+          "z": 1,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"b4795500515b532b8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 820, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.year\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_date\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_date\"}}, \"Property\": \"year\"}, \"Name\": \"dim_date.year\", \"NativeReferenceName\": \"year\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Year'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 970,
+          "y": 20,
+          "z": 2,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"efbaf46df63e5c488\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 970, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customer.customer_state\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_state\"}, \"Name\": \"dim_customer.customer_state\", \"NativeReferenceName\": \"customer_state\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customer state'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1120,
+          "y": 20,
+          "z": 3,
+          "width": 140,
+          "height": 55,
+          "config": "{\"name\": \"482eb06a62b856bb9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1120, \"y\": 20, \"z\": 0, \"width\": 140, \"height\": 55}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_product.category\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_product\", \"Entity\": \"dim_product\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_product\"}}, \"Property\": \"category\"}, \"Name\": \"dim_product.category\", \"NativeReferenceName\": \"category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 95,
+          "z": 4,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"f52573be0dd15b2eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Customers\"}, \"Name\": \"fact_orders.Customers\", \"NativeReferenceName\": \"Customers\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 227,
+          "y": 95,
+          "z": 5,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"4d764493cdbd5306a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 227, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Repeat Customer %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Repeat Customer %\"}, \"Name\": \"fact_orders.Repeat Customer %\", \"NativeReferenceName\": \"Repeat Customer %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Repeat Customer %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 95,
+          "z": 6,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"e7818eec16f254459\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_order_items.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_order_items\", \"Entity\": \"fact_order_items\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}, \"Name\": \"fact_order_items.Revenue\", \"NativeReferenceName\": \"Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 641,
+          "y": 95,
+          "z": 7,
+          "width": 195,
+          "height": 95,
+          "config": "{\"name\": \"34c0a26108f95dfea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 641, \"y\": 95, \"z\": 0, \"width\": 195, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Avg Order Value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Avg Order Value\"}, \"Name\": \"fact_orders.Avg Order Value\", \"NativeReferenceName\": \"Avg Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Order Value'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 205,
+          "z": 8,
+          "width": 400,
+          "height": 500,
+          "config": "{\"name\": \"4479753971cf5030b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 205, \"z\": 0, \"width\": 400, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_customer.customer_type\"}], \"Y\": [{\"queryRef\": \"fact_orders.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}, {\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_type\"}, \"Name\": \"dim_customer.customer_type\", \"NativeReferenceName\": \"customer_type\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Customers\"}, \"Name\": \"fact_orders.Customers\", \"NativeReferenceName\": \"Customers\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'One-time vs repeat customers'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 435,
+          "y": 205,
+          "z": 9,
+          "width": 400,
+          "height": 500,
+          "config": "{\"name\": \"d2f9e10d3fcc5f6ab\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 435, \"y\": 205, \"z\": 0, \"width\": 400, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_customer.recency_band\"}], \"Y\": [{\"queryRef\": \"fact_orders.Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}, {\"Name\": \"fact_orders\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"recency_band\"}, \"Name\": \"dim_customer.recency_band\", \"NativeReferenceName\": \"recency_band\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_orders\"}}, \"Property\": \"Customers\"}, \"Name\": \"fact_orders.Customers\", \"NativeReferenceName\": \"Customers\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"recency_band\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customers by days since last order'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850,
+          "y": 205,
+          "z": 10,
+          "width": 410,
+          "height": 500,
+          "config": "{\"name\": \"4cae838b15415238a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 205, \"z\": 0, \"width\": 410, \"height\": 500}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_customer.customer_state\"}], \"Y\": [{\"queryRef\": \"fact_order_items.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"dim_customer\", \"Entity\": \"dim_customer\", \"Type\": 0}, {\"Name\": \"fact_order_items\", \"Entity\": \"fact_order_items\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"dim_customer\"}}, \"Property\": \"customer_state\"}, \"Name\": \"dim_customer.customer_state\", \"NativeReferenceName\": \"customer_state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}, \"Name\": \"fact_order_items.Revenue\", \"NativeReferenceName\": \"Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"fact_order_items\"}}, \"Property\": \"Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by customer state'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "BaseThemes/CY26SU05.json",
+            "name": "CY26SU05"
+          }
+        ]
+      }
+    }
+  ]
+}

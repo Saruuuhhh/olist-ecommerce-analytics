@@ -1,0 +1,6 @@
+data/raw/
+data/model/
+__pycache__/
+.pytest_cache/
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
